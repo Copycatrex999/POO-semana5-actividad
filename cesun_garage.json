@@ -1,0 +1,20 @@
+[
+    {
+        "brand": "honda",
+        "model": "civic",
+        "type": "Car",
+        "num_doors": 4
+    },
+    {
+        "brand": "4554",
+        "model": "44",
+        "type": "Car",
+        "num_doors": 54
+    },
+    {
+        "brand": "44444444444444",
+        "model": "555555555",
+        "type": "Boat",
+        "is_sailboat": false
+    }
+]
